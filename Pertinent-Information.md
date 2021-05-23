@@ -14,8 +14,8 @@ There are certain existing bots which perform similar kind of functions such as 
  wall climbing bots.
  construction bots ( robotic arm, robotic exoskeleton, traditional robots) but the function of the rope walking bot is very unique and specific.
 
-#**Objectives**
- This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.electronicscomp.com%2Fir-sensor-module-india&psig=AOvVaw22LyJkz6wXh8KgBfWYqI-2&ust=1621881232712000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODb0aG44PACFQAAAAAdAAAAABAD)
+**Objectives**
+ This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position. 
 
 
 
