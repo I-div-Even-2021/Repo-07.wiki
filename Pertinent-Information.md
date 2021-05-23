@@ -31,10 +31,10 @@ This bot can be used for rescue operations, military operations, and also provid
 **Following are the details about components used in the construction of Rope walking robot –**
 
 _ Rectangular plates-_ 
-        Provide the basic platform for the other components as well as acts as a payload carrying space while moving across the rope.
+     Provide the basic platform for the other components as well as acts as a payload carrying space while moving across the rope.
 
 _ L shape- _
-        Two L shapes of similar shape and size are used to bring wheels in contact with IR sensors and the rope, thus making the devise look much simpler.
+    Two L shapes of similar shape and size are used to bring wheels in contact with IR sensors and the rope, thus making the devise look much simpler.
 
  _Dc motor-_
         To ensure the success rate of robot moving across the rope will require one DC motor. The torque generated in DC motor is not solely used in moving across the rope, but also in overcoming the frictional force and the resistance force caused by the wheels with the rope, therefore, it must have high torque.
