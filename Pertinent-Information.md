@@ -38,7 +38,7 @@ This bot can be used for rescue operations, military operations, and also provid
 **L shape-**
     Two L shapes of similar shape and size are used to bring wheels in contact with IR sensors and the rope, thus making the devise look much simpler.
 
- **Dc motor-**
+ ## **Dc motor-**
       To ensure the success rate of robot moving across the rope will require one DC motor. The torque generated in DC motor is not solely used in moving across the rope, but also in overcoming the frictional force and the resistance force caused by the wheels with the rope, therefore, it must have high torque.
  ###  **_Principle_** - The working principle DC motor is based on the fact that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force at starts rotating. Its direction of rotation depends upon Fleming's left hand rule.
 
