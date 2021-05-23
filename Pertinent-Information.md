@@ -1,3 +1,5 @@
+
+***
 Rope Walking robot is a type of automatic machine which is capable of movement in a given environment. Various tasks can be carried out to serve humans, such as inspection, security and etc.
     Robots have been advancing exponentially over the last three decades, moving beyond the traditional bounds of industrial applications into services, missions, sharing social spaces with humans. Robotic solutions offer enormous potential in significantly minimizing risks to humans.
    In 1983, Murthy and Raibert had presented a one legged robot named 3D Hopper. Even though 3D Hopper had one leg, it was able to stabilize itself and move around efficiently. Zeglin had developed a two legged robot named Uniroo  which was similar to a kangaroo.
@@ -13,11 +15,14 @@ The need for rope walking bot is mentioned below. There are certain existing bot
 This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.> 
 
 **Methodology-**
-The components required are shown the below > * Table.1
-S.no	Electronics components/parts	Mechanical components/parts
-1.	DC motor	                 2 short rectangular plates
-2.	2 IR sensors	                 3 short L
-3. 	wires	                         2 wheels
+
+> The components required are shown in the below Table.1
+
+	1. Electronics components       -  Mechanical components
+1. 	DC motor	             |  2 short rectangular plates 
+1. 	2 IR sensors	             |  3 short L shaped plates  
+1.  	wires	                     |  2 wheels
+                         
                      > Table 1- components required for constructing
 In this subtopic the discussion is mainly about the mechanical part construction of the bot. 
 First of all the platform is made with the help of two short rectangular plates and three short L as shown in the sketch below.
