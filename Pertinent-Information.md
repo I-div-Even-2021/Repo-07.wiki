@@ -16,7 +16,7 @@ This bot can be used for rescue operations, military operations, and also provid
 
 **Methodology-**
 
-> The components required are shown below :
+ The components that might be required for construction-
 
 > Electrical components-
 * DC motor 
@@ -28,7 +28,7 @@ This bot can be used for rescue operations, military operations, and also provid
 * short L shaped plates
 * wheels
                          
-                     > Table 1- components required for constructing
+                     
 In this subtopic the discussion is mainly about the mechanical part construction of the bot. 
 First of all the platform is made with the help of two short rectangular plates and three short L as shown in the sketch below.
 One more platform same as that of previous one is made. Now both the platforms are added together with the help of flexible strips. 
