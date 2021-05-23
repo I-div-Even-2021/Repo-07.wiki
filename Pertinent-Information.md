@@ -13,12 +13,12 @@ The need for rope walking bot is mentioned below. There are certain existing bot
 This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.> 
 
 **Methodology-**
-The components required are shown the below Table.1
+The components required are shown the below > * Table.1
 S.no	Electronics components/parts	Mechanical components/parts
 1.	DC motor	                 2 short rectangular plates
 2.	2 IR sensors	                 3 short L
 3. 	wires	                         2 wheels
-                     Table 1- components required for constructing
+                     > Table 1- components required for constructing
 In this subtopic the discussion is mainly about the mechanical part construction of the bot. 
 First of all the platform is made with the help of two short rectangular plates and three short L as shown in the sketch below.
 One more platform same as that of previous one is made. Now both the platforms are added together with the help of flexible strips. 
