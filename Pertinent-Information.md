@@ -1,5 +1,5 @@
 **Abstract-**
-***
+
 Rope Walking robot is a type of automatic machine which is capable of movement in a given environment. Various tasks can be carried out to serve humans, such as inspection, security and etc.
     Robots have been advancing exponentially over the last three decades, moving beyond the traditional bounds of industrial applications into services, missions, sharing social spaces with humans. Robotic solutions offer enormous potential in significantly minimizing risks to humans.
    In 1983, Murthy and Raibert had presented a one legged robot named 3D Hopper. Even though 3D Hopper had one leg, it was able to stabilize itself and move around efficiently. Zeglin had developed a two legged robot named Uniroo  which was similar to a kangaroo.
@@ -14,7 +14,7 @@ The need for rope walking bot is mentioned below. There are certain existing bot
 # **Applications in real world-**
 This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.> 
 
-**Methodology-**
+# **Methodology-**
 
  The components that might be required for construction-
 
@@ -28,7 +28,7 @@ This bot can be used for rescue operations, military operations, and also provid
 * short L shaped plates
 * wheels
                                             
-**Following are the details about components used in the construction of Rope walking robot –**
+# **Following are the details about components used in the construction of Rope walking robot –**
 
 _ Rectangular plates-_ 
      Provide the basic platform for the other components as well as acts as a payload carrying space while moving across the rope.
@@ -42,10 +42,10 @@ _ L shape- _
 _IR sensor-_
         IR sensor is an electronic device, that emits the light in order to sense some object of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. The IR sensor is used in rope walking robot in order to avoid the obstacles. Here IR sensor is used rather than ultrasonic sensor because IR sensor is faster in response time.
 
-**Conclusion-**
+# **Conclusion-**
 This project introduces a new and effective approach for rope walking robot. In this robot the major components are 1 DC motor, 2 IR sensors in order to perform the major task that is moving across the rope carrying a certain payload. This system in general is easy to build and to control. The most important feature of this robot is its speed which is greater than other rope walking bots and hence completes the task by reaching the destination in less time.
 
-**References**
+# **References**
 1.  Murthy, S.S.,  Raibert, M.H ., 1984. 3D Balance in Legged Locomotion.
 1.  Zeglin, G.J., 1991. Uniroo: A One-Legged Dynamic Hopping Robot , BS Thesis, Department of Mechanical Engineering ,Massachusetts Institute of 
     Technology , Cambridge, Massachusettes
