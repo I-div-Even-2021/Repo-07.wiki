@@ -1,8 +1,8 @@
-**Abstract-**
+# **Abstract-**
 
 * Rope Walking robot is a type of automatic machine which is capable of movement in a given environment. Various tasks can be carried out to serve humans, such as inspection, security and etc.
 
-** Introduction**
+# ** Introduction**
    *  Robots have been advancing exponentially over the last three decades, moving beyond the traditional bounds of industrial applications into services, missions, sharing social spaces with humans. Robotic solutions offer enormous potential in significantly minimizing risks to humans.
   *  In 1983, Murthy and Raibert had presented a one legged robot named 3D Hopper. Even though 3D Hopper had one leg, it was able to stabilize itself and move around efficiently. Zeglin had developed a two legged robot named Uniroo  which was similar to a kangaroo.
 * The above mentioned robots are moving robots on the plain surface. Rope climbing robot is another type of robot. However, the medium that rope climbing robot uses is not floor, it is along the rope which the bot clings on. This bot can be used in rescue operation for delivering casualties and also can be used for industrial purpose.
