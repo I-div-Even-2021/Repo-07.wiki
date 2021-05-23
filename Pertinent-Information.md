@@ -9,10 +9,13 @@
 ![](http://jeffkahl.weebly.com/uploads/5/3/6/2/53626753/6884170_orig.jpg)
 
 # **Existing solutions to the need statement-**> 
-The need for rope walking bot is mentioned below. There are certain existing bots which perform similar kind of functions such as four legged or two legged walking bots, wall climbing bots, construction bots ( robotic arm, robotic exoskeleton, traditional robots) but the function of the rope walking bot is very unique and specific.
+The need for rope walking bot is mentioned below. 
+There are certain existing bots which perform similar kind of functions such as four legged or two legged walking bots.
+ wall climbing bots.
+ construction bots ( robotic arm, robotic exoskeleton, traditional robots) but the function of the rope walking bot is very unique and specific.
 
-# **Applications in real world-**
-This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.> 
+#**Objectives**
+ This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.electronicscomp.com%2Fir-sensor-module-india&psig=AOvVaw22LyJkz6wXh8KgBfWYqI-2&ust=1621881232712000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODb0aG44PACFQAAAAAdAAAAABAD)
 
 
 
@@ -47,13 +50,16 @@ This bot can be used for rescue operations, military operations, and also provid
  ###  **_Principle_**
  - The working principle DC motor is based on the fact that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force at starts rotating. Its direction of rotation depends upon Fleming's left hand rule.
 
+![](https://5.imimg.com/data5/KA/HR/MY-8716310/rs-775-7000rpm-12v-dc-motor-500x500.jpeg)
+
+
 **IR sensor-**
         IR sensor is an electronic device, that emits the light in order to sense some object of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. The IR sensor is used in rope walking robot in order to avoid the obstacles. Here IR sensor is used rather than ultrasonic sensor because IR sensor is faster in response time.
  ### **_ Principle_** 
 - The basic of concept of an Infrared sensor which is used as obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.electronicscomp.com%2Fir-sensor-module-india&psig=AOvVaw22LyJkz6wXh8KgBfWYqI-2&ust=1621881232712000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODb0aG44PACFQAAAAAdAAAAABAD)
 
-# **Conclusion-**
-This project introduces a new and effective approach for rope walking robot. In this robot the major components are 1 DC motor, 2 IR sensors in order to perform the major task that is moving across the rope carrying a certain payload. This system in general is easy to build and to control. The most important feature of this robot is its speed which is greater than other rope walking bots and hence completes the task by reaching the destination in less time.
+
 
 # **References**
 1.  Murthy, S.S.,  Raibert, M.H ., 1984. 3D Balance in Legged Locomotion.
