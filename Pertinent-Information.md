@@ -1,8 +1,8 @@
 # **Abstract-**
 
-* Rope Walking robot is a type of automatic machine which is capable of movement in a given environment. Various tasks can be carried out to serve humans, such as inspection, security and etc.
+ Rope Walking robot is a type of automatic machine which is capable of movement in a given environment. Various tasks can be carried out to serve humans, such as inspection, security and etc. The robots moving on a rope is an interesting domain with research potential and various applications.
 
-# ** Introduction**
+#  Introduction-
    *  Robots have been advancing exponentially over the last three decades, moving beyond the traditional bounds of industrial applications into services, missions, sharing social spaces with humans. Robotic solutions offer enormous potential in significantly minimizing risks to humans.
   *  In 1983, Murthy and Raibert had presented a one legged robot named 3D Hopper. Even though 3D Hopper had one leg, it was able to stabilize itself and move around efficiently. Zeglin had developed a two legged robot named Uniroo  which was similar to a kangaroo.
 * The above mentioned robots are moving robots on the plain surface. Rope climbing robot is another type of robot. However, the medium that rope climbing robot uses is not floor, it is along the rope which the bot clings on. This bot can be used in rescue operation for delivering casualties and also can be used for industrial purpose.
@@ -60,6 +60,7 @@ There are certain existing bots which perform similar kind of functions such as 
  ### **_ Principle_** 
 - The basic of concept of an Infrared sensor which is used as obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.
 ![](https://i0.wp.com/www.nuttyengineer.com/wp-content/uploads/2016/10/IR-sensor.jpg?fit=800%2C800&ssl=1)
+
 
 
 
