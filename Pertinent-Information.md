@@ -57,7 +57,7 @@ There are certain existing bots which perform similar kind of functions such as 
         IR sensor is an electronic device, that emits the light in order to sense some object of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. The IR sensor is used in rope walking robot in order to avoid the obstacles. Here IR sensor is used rather than ultrasonic sensor because IR sensor is faster in response time.
  ### **_ Principle_** 
 - The basic of concept of an Infrared sensor which is used as obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.electronicscomp.com%2Fir-sensor-module-india&psig=AOvVaw22LyJkz6wXh8KgBfWYqI-2&ust=1621881232712000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCODb0aG44PACFQAAAAAdAAAAABAD)
+![](https://i0.wp.com/www.nuttyengineer.com/wp-content/uploads/2016/10/IR-sensor.jpg?fit=800%2C800&ssl=1)
 
 
 
