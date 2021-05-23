@@ -14,6 +14,9 @@ The need for rope walking bot is mentioned below. There are certain existing bot
 # **Applications in real world-**
 This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.> 
 
+https://1.bp.blogspot.com/-A7ETPl0ZQrk/WdcQBauPpjI/AAAAAAAAIr4/9OuYHh75clo-XcIHDsTft363vY3AF8iVQCLcBGAs/s1600/8.jpg
+
+
 # **Methodology-**
 
  The components that might be required for construction-
@@ -36,8 +39,8 @@ This bot can be used for rescue operations, military operations, and also provid
 **L shape-**
     Two L shapes of similar shape and size are used to bring wheels in contact with IR sensors and the rope, thus making the devise look much simpler.
 
-** Dc motor-**
-        To ensure the success rate of robot moving across the rope will require one DC motor. The torque generated in DC motor is not solely used in moving across the rope, but also in overcoming the frictional force and the resistance force caused by the wheels with the rope, therefore, it must have high torque.
+ **Dc motor-**
+      To ensure the success rate of robot moving across the rope will require one DC motor. The torque generated in DC motor is not solely used in moving across the rope, but also in overcoming the frictional force and the resistance force caused by the wheels with the rope, therefore, it must have high torque.
 
 **IR sensor-**
         IR sensor is an electronic device, that emits the light in order to sense some object of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. The IR sensor is used in rope walking robot in order to avoid the obstacles. Here IR sensor is used rather than ultrasonic sensor because IR sensor is faster in response time.
