@@ -6,13 +6,13 @@ The above mentioned robots are moving robots on the plain surface. Rope climbing
 
 ![](http://jeffkahl.weebly.com/uploads/5/3/6/2/53626753/6884170_orig.jpg)
 
-Existing solutions to the need statement-
+**Existing solutions to the need statement-**> 
 The need for rope walking bot is mentioned below. There are certain existing bots which perform similar kind of functions such as four legged or two legged walking bots, wall climbing bots, construction bots ( robotic arm, robotic exoskeleton, traditional robots) but the function of the rope walking bot is very unique and specific.
 
-Applications in real world-
-This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.
+**Applications in real world-**
+This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.> 
 
-Methodology-
+**Methodology-**
 The components required are shown the below Table.1
 S.no	Electronics components/parts	Mechanical components/parts
 1.	DC motor	                 2 short rectangular plates
