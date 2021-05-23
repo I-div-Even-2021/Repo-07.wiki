@@ -30,16 +30,16 @@ This bot can be used for rescue operations, military operations, and also provid
                                             
 # **Following are the details about components used in the construction of Rope walking robot –**
 
-_ Rectangular plates-_ 
+**Rectangular plates-**
      Provide the basic platform for the other components as well as acts as a payload carrying space while moving across the rope.
 
-_ L shape- _
+**L shape-**
     Two L shapes of similar shape and size are used to bring wheels in contact with IR sensors and the rope, thus making the devise look much simpler.
 
- _Dc motor-_
+** Dc motor-**
         To ensure the success rate of robot moving across the rope will require one DC motor. The torque generated in DC motor is not solely used in moving across the rope, but also in overcoming the frictional force and the resistance force caused by the wheels with the rope, therefore, it must have high torque.
 
-_IR sensor-_
+**IR sensor-**
         IR sensor is an electronic device, that emits the light in order to sense some object of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. The IR sensor is used in rope walking robot in order to avoid the obstacles. Here IR sensor is used rather than ultrasonic sensor because IR sensor is faster in response time.
 
 # **Conclusion-**
