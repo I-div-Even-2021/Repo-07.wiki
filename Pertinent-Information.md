@@ -38,13 +38,15 @@ This bot can be used for rescue operations, military operations, and also provid
 **L shape-**
     Two L shapes of similar shape and size are used to bring wheels in contact with IR sensors and the rope, thus making the devise look much simpler.
 
- ## **Dc motor-**
+ **Dc motor-**
       To ensure the success rate of robot moving across the rope will require one DC motor. The torque generated in DC motor is not solely used in moving across the rope, but also in overcoming the frictional force and the resistance force caused by the wheels with the rope, therefore, it must have high torque.
- ###  **_Principle_** - The working principle DC motor is based on the fact that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force at starts rotating. Its direction of rotation depends upon Fleming's left hand rule.
+ ###  **_Principle_**
+ - The working principle DC motor is based on the fact that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force at starts rotating. Its direction of rotation depends upon Fleming's left hand rule.
 
 **IR sensor-**
         IR sensor is an electronic device, that emits the light in order to sense some object of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion. The IR sensor is used in rope walking robot in order to avoid the obstacles. Here IR sensor is used rather than ultrasonic sensor because IR sensor is faster in response time.
- ### **_ Principle_** - The basic of concept of an Infrared sensor which is used as obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.
+ ### **_ Principle_** 
+- The basic of concept of an Infrared sensor which is used as obstacle detector is to transmit an infrared signal, this infrared signal bounces from the surface of an object and the signal is received at the infrared receiver.
 
 # **Conclusion-**
 This project introduces a new and effective approach for rope walking robot. In this robot the major components are 1 DC motor, 2 IR sensors in order to perform the major task that is moving across the rope carrying a certain payload. This system in general is easy to build and to control. The most important feature of this robot is its speed which is greater than other rope walking bots and hence completes the task by reaching the destination in less time.
