@@ -13,8 +13,7 @@ The need for rope walking bot is mentioned below. There are certain existing bot
 
 # **Applications in real world-**
 This bot can be used for rescue operations, military operations, and also provide ease to constructors: enable them to monitor the whole environment at stationary position.> 
-
-https://1.bp.blogspot.com/-A7ETPl0ZQrk/WdcQBauPpjI/AAAAAAAAIr4/9OuYHh75clo-XcIHDsTft363vY3AF8iVQCLcBGAs/s1600/8.jpg
+![]( https://1.bp.blogspot.com/-A7ETPl0ZQrk/WdcQBauPpjI/AAAAAAAAIr4/9OuYHh75clo-XcIHDsTft363vY3AF8iVQCLcBGAs/s1600/8.jpg)
 
 
 # **Methodology-**
