@@ -19,9 +19,9 @@ This bot can be used for rescue operations, military operations, and also provid
 > The components required are shown in the below Table.1
 
 	1. Electronics components       -  Mechanical components
-1. 	DC motor	             |  2 short rectangular plates 
-1. 	2 IR sensors	             |  3 short L shaped plates  
-1.  	wires	                     |  2 wheels
+1. 	DC motor	             -  2 short rectangular plates 
+1. 	2 IR sensors	             -  3 short L shaped plates  
+1.  	wires	                     -  2 wheels
                          
                      > Table 1- components required for constructing
 In this subtopic the discussion is mainly about the mechanical part construction of the bot. 
