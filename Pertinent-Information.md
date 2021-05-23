@@ -1,9 +1,9 @@
 **Abstract-**
 
-Rope Walking robot is a type of automatic machine which is capable of movement in a given environment. Various tasks can be carried out to serve humans, such as inspection, security and etc.
-    Robots have been advancing exponentially over the last three decades, moving beyond the traditional bounds of industrial applications into services, missions, sharing social spaces with humans. Robotic solutions offer enormous potential in significantly minimizing risks to humans.
-   In 1983, Murthy and Raibert had presented a one legged robot named 3D Hopper. Even though 3D Hopper had one leg, it was able to stabilize itself and move around efficiently. Zeglin had developed a two legged robot named Uniroo  which was similar to a kangaroo.
-The above mentioned robots are moving robots on the plain surface. Rope climbing robot is another type of robot. However, the medium that rope climbing robot uses is not floor, it is along the rope which the bot clings on. This bot can be used in rescue operation for delivering casualties and also can be used for industrial purpose.
+* Rope Walking robot is a type of automatic machine which is capable of movement in a given environment. Various tasks can be carried out to serve humans, such as inspection, security and etc.
+   *  Robots have been advancing exponentially over the last three decades, moving beyond the traditional bounds of industrial applications into services, missions, sharing social spaces with humans. Robotic solutions offer enormous potential in significantly minimizing risks to humans.
+  *  In 1983, Murthy and Raibert had presented a one legged robot named 3D Hopper. Even though 3D Hopper had one leg, it was able to stabilize itself and move around efficiently. Zeglin had developed a two legged robot named Uniroo  which was similar to a kangaroo.
+* The above mentioned robots are moving robots on the plain surface. Rope climbing robot is another type of robot. However, the medium that rope climbing robot uses is not floor, it is along the rope which the bot clings on. This bot can be used in rescue operation for delivering casualties and also can be used for industrial purpose.
 ![](http://jeffkahl.weebly.com/uploads/5/3/6/2/53626753/9912778_orig.jpg)
 
 ![](http://jeffkahl.weebly.com/uploads/5/3/6/2/53626753/6884170_orig.jpg)
@@ -60,6 +60,10 @@ This project introduces a new and effective approach for rope walking robot. In 
 1.  Zeglin, G.J., 1991. Uniroo: A One-Legged Dynamic Hopping Robot , BS Thesis, Department of Mechanical Engineering ,Massachusetts Institute of 
     Technology , Cambridge, Massachusettes
 1.  (October 16, 2018). An Introductory Robot Programming tutorial.https://www.toptal.com/robotics/programming-a-robot-an-introductory-tutorial 
+  1.   https://www.instructables.com/Complete-Motor-Guide-for-Robotics/
+1.     https://www.intorobotics.com/use-infraredir-sensors-tutorials/
+1.     https://www.sciencedirect.com/science/article/pii/S1877705812026100
+1.     https://www.youtube.com/watch?v=IW5s7fS80bc
  
 
 
