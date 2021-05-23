@@ -59,12 +59,12 @@ This project introduces a new and effective approach for rope walking robot. In 
 1.  Murthy, S.S.,  Raibert, M.H ., 1984. 3D Balance in Legged Locomotion.
 1.  Zeglin, G.J., 1991. Uniroo: A One-Legged Dynamic Hopping Robot , BS Thesis, Department of Mechanical Engineering ,Massachusetts Institute of 
     Technology , Cambridge, Massachusettes
-1.  (October 16, 2018). An Introductory Robot Programming tutorial.https://www.toptal.com/robotics/programming-a-robot-an-introductory-tutorial 
-  1.   
-1.     https://www.intorobotics.com/use-infraredir-sensors-tutorials/
-1.     https://www.sciencedirect.com/science/article/pii/S1877705812026100
-1.     https://www.youtube.com/watch?v=IW5s7fS80bc
- 
+1.  (October 16, 2018). An Introductory Robot Programming tutorial.https://www.toptal.com/robotics/programming-a-robot-an-introductory-tutorial   
+1.   [IR sensors in robotics](https://www.intorobotics.com/use-infraredir-sensors-tutorials/)
+1.   [Piston mechanism based rope climbing bot]( https://www.sciencedirect.com/science/article/pii/S1877705812026100)
+1.  [Motors in Robotics](https://www.youtube.com/watch?v=IW5s7fS80bc)
+1.  [Rope climbing wheeled robot](https://www.academia.edu/37497628/Rope_Climbing_Robot_Design_and_Analysis)
 
+ 
 
 
